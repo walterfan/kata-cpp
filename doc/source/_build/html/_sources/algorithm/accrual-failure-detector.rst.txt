@@ -1,5 +1,0 @@
-Accrual Failure Detector
-=============================
-
-
-
